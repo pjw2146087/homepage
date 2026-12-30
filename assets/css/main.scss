@@ -107,3 +107,40 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+// Keep the existing academic layout and its mobile breakpoints.
+.profile_box {
+  .author__avatar img {
+    display: block;
+    height: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 5px;
+
+    @include breakpoint($large) {
+      border-radius: 9px;
+    }
+  }
+  .author__name span { white-space: nowrap; }
+  .author__degree { margin-bottom: .9em; }
+  .author__urls_sm { white-space: nowrap; }
+  @media (max-width: 360px) {
+    .author__name { font-size: 1em; }
+    .author__urls_sm { font-size: 1.35em; }
+  }
+}
+
+.academic-profile {
+  overflow-wrap: anywhere;
+  > p, li { line-height: 1.65; }
+  .publication-key { font-size: .9em; color: #5b636b; }
+  .publications li { margin-bottom: .85em; }
+  .openings-link { margin-top: .85em; }
+  a { text-underline-offset: .12em; }
+}
+
+// Keep all section links in one row between the tablet and desktop breakpoints.
+@media (min-width: $medium) and (max-width: ($large - 1px)) {
+  .masthead__menu-item--lg { padding-right: 1em; }
+  .greedy-nav .visible-links a { margin: 0 calc(5vw - 33px); }
+}

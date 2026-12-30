@@ -1,24 +1,17 @@
-# main links links
 main:
   - title: "About Me"
-    url: "/homepage/#about-me"
-
-  # - title: "News"
-  #   url: "/homepage/#-news"
-
-  - title: "教育背景"
-    url: "/homepage/#-educations"
-
+    url: "#about-me"
+  - title: "教育与工作"
+    url: "#-educations"
+  - title: "科研项目"
+    url: "#-projects"
   - title: "学术研究"
-    url: "/homepage/#-publications"
-
+    url: "#-publications"
+  - title: "学术服务"
+    url: "#-academic-service"
   - title: "个人荣誉"
-    url: "/homepage/#-honors-and-awards"
-
-
-
-  # - title: "Invited Talks"
-  #   url: "/homepage/#-invited-talks"
-
-  # - title: "Internships"
-  #   url: "/homepage/#-internships"
+    url: "#-honors-and-awards"
+  - title: "招生招聘"
+    url: "#-opportunities"
+  - title: "指导学生"
+    url: "#-students"

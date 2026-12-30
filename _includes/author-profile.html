@@ -2,23 +2,24 @@
   {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
 {% endif %}
 
-<div itemscope itemtype="http://schema.org/Person" class="profile_box">
+{% assign profile = site.data.profile %}
+{% assign contact_email = profile.email | default: author.email %}
+<div itemscope itemtype="https://schema.org/Person" class="profile_box">
 
   <div class="author__avatar">
     <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
   </div>
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
-    {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    <h3 class="author__name" itemprop="name">{{ profile.name | escape }} <span lang="en">({{ profile.name_en | escape }})</span></h3>
+    <p class="author__bio">{{ profile.university | escape }}<br>{{ profile.college | escape }}</p>
   </div>
 
   <div class="author__urls-wrapper">
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
     <ul class="author__urls social-icons">
-      {% if site.description %}
-        <li><div style="white-space: normal; margin-bottom: 1em;">{{ site.description }}</div></li>
-      {% endif %}
+      <li class="author__degree">{{ profile.degree | escape }}</li>
+      <li><a href="{{ profile.school_url | escape }}" rel="noopener"><i class="fas fa-fw fa-university" aria-hidden="true"></i> 学校主页</a></li>
       {% if author.location %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>
       {% endif %}
@@ -28,8 +29,8 @@
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i> Website</a></li>
       {% endif %}
-      {% if author.email %}
-        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
+      {% if contact_email %}
+        <li><a href="mailto:{{ contact_email | escape }}" aria-label="发送邮件给{{ profile.name | escape }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
       {% endif %}
       {% if author.keybase %}
         <li><a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i> Keybase</a></li>
@@ -120,11 +121,12 @@
 {% endif %}
     </ul>
       <div class="author__urls_sm">
+      <a href="{{ profile.school_url | escape }}" aria-label="学校主页" rel="noopener"><i class="fas fa-fw fa-university" aria-hidden="true"></i></a>
       {% if author.uri %}
         <a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i></a>
       {% endif %}
-      {% if author.email %}
-        <a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
+      {% if contact_email %}
+        <a href="mailto:{{ contact_email | escape }}" aria-label="发送邮件给{{ profile.name | escape }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.keybase %}
         <a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i></a>

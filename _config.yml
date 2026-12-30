@@ -7,8 +7,10 @@
 
 # Site Settings
 title                    : "潘家文(Jiawen Pan)"
-description              : "Ph.D. candidate at the College of Information and Electrical Engineering, China Agricultural University. "
-repository               : "RayeRen/acad-homepage.github.io"
+description              : "潘家文（Jiawen Pan）｜农业数据挖掘、计算机视觉与智能决策"
+url                      : "https://pjw2146087.github.io"
+baseurl                  : "/homepage"
+repository               : "pjw2146087/homepage"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -22,13 +24,13 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "潘家文(Jiawen Pan)"
-  avatar           : "images/picture.jpg"
-  bio              : "中国农业大学"
-  location         : "济南, 中国"
+  avatar           : "images/picture-fafu.jpg"
+  bio              :  # 主页资料统一维护在 _data/profile.json
+  location         :
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
-  email            : "cau_panjiawen@cau.edu.cn"
+  googlescholar    :
+  email            :  # 主页邮箱取自 _data/profile.json
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -153,6 +155,7 @@ whitelist:
   - jekyll-gist
   - jekyll-feed
   - jemoji
+  - jekyll-redirect-from
 
 
 # HTML Compression

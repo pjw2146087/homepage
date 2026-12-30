@@ -1,0 +1,7 @@
+<ul class="publications">
+  {% for paper in include.papers %}
+  {% assign last_char = paper.authors | slice: -1 %}
+  {% capture citation %}{{ paper.authors | escape }}{% unless last_char == "." %}.{% endunless %} {{ paper.title | escape }}{{ paper.venue | escape }}{% endcapture %}
+  <li>{% if paper.url.size > 0 %}<a href="{{ paper.url | escape }}" rel="noopener">{{ citation }}</a>{% else %}{{ citation }}{% endif %}{% if paper.note.size > 0 %}（{{ paper.note | escape }}）{% endif %}.</li>
+  {% endfor %}
+</ul>
