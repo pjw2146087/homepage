@@ -8,6 +8,7 @@ on:
       - "_data/profile.json"
       - "_data/publications.json"
       - "_tools/export_school.py"
+      - "_tools/webplus.css"
       - ".github/workflows/webplus-export.yml"
 
 permissions:

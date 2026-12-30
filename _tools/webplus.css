@@ -1,0 +1,68 @@
+#container .left .mb .post-40,#container .left .mc .post-52,#container .left .mb .post-41{display:none!important}
+body{background:white!important;font:16px/1.75 "Segoe UI","Microsoft YaHei",sans-serif;color:#43494e}
+#header,#header .head{background:#fff;height:auto}
+#header{border-bottom:1px solid #e8ebed}
+#header .head{display:flex;align-items:center;justify-content:space-between;min-height:56px;flex-wrap:wrap}
+#header .head:before{content:"福建农林大学　教师个人主页";font-size:17px;font-weight:bold}
+#header .welcome{width:auto;float:none}
+#header .welcome a{font:14px/36px "Microsoft YaHei",sans-serif;color:#59646d;margin:0 16px 0 0}
+#header .inner,#container .inner{width:94%;max-width:1260px;margin:auto;min-height:0}
+#container .szgk,#container .abcv{float:none;opacity:1;background:none;width:100%}
+#container .abcv{display:grid;grid-template-columns:210px minmax(0,1fr);gap:0 4%;align-items:start;padding:24px 0 48px}
+#container .abcv .mod{float:none;width:auto!important;min-width:0;min-height:0;background:none;opacity:1}
+#container .mod1{grid-column:1;grid-row:1;padding-top:4px}
+#container .mainbox.mod2{grid-column:2;grid-row:1}
+#container .mod3{display:none}
+#container .left{padding:0}
+#container .ma img{width:162px;height:auto;max-width:100%;display:block;border-radius:9px}
+#container .mb .post-4 .con1{font-size:24px;line-height:1.5;color:#363c41}
+#container .mb .post-4 .con1:after{content:"Jiawen Pan";display:block;font:18px/1.5 "Segoe UI",sans-serif}
+#container .ma,#container .mb,#container .mc{margin:0;float:none}
+#container .mb .post-42{min-height:0;margin:0}
+#container .mc .post-51,#container .mc .post-55,#container .mc .post-57,#container .mc .post-58{display:none}
+#container .mc .post .aa,#container .mc .post .con{float:none;width:auto;color:#40474b;font-size:15px;line-height:1.65;overflow-wrap:anywhere}
+#container .mc .post .aa span{background:none!important;color:#68747c;font-size:13px;padding:0}
+#container .mc .post-56 .con{color:#175ba0}
+#container .foot p,#container .num,#container .Column_VisitCount{margin:0;text-align:left;font:13px/1.7 "Microsoft YaHei",sans-serif;color:#68747c}
+#container .mod2 .right{width:100%!important;margin:0!important;padding:0!important}
+#container .mod2 table{table-layout:fixed;width:100%}
+#container .scroll,#container #div5{height:auto;overflow:visible}
+#container .scroll{display:flex;flex-direction:column}
+#container .scroll .maincon{display:flow-root!important;min-width:0}
+#container .scroll .maincon:first-child,#container .scroll .maincon:nth-child(2),#container .scroll .maincon:nth-child(2) .post-31,#container .scroll .maincon:nth-child(2) .con{display:contents!important}
+#container .scroll .show_2{order:1}
+#container .scroll #pjw-admissions,#container .scroll #pjw-admissions~*{order:2}
+#container .scroll .mg .tt{display:none}
+#container .scroll .show_3:empty{display:none}
+#container .scroll .mi,#container .scroll .me,#container .scroll .mf,#container .scroll .mg{float:none}
+#container .scroll .post-9,#container .scroll .post-10{min-height:0;margin:0}
+#container .scroll .tt{height:auto;margin:24px 0 12px;border-bottom:1px solid #e8ebed}
+#container .scroll .tt .tit{display:block;float:none}
+#container .scroll .tt .tit .title,#container .scroll .tt .tit .title a{color:#3e454b;font:bold 22px/1.9 "Microsoft YaHei",sans-serif;height:auto;padding:0;background:none}
+#container .right .con,#container .right .con p{color:#42494e;font:16px/1.85 "Segoe UI","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+#container .right .con p{margin:0 0 10px;text-indent:0}
+#container .right .con a[href]{color:#175ba0;text-decoration:underline;text-underline-offset:3px}
+#container .right .con .pjw-nav{display:flex;gap:6px 23px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid #e8ebed;margin-bottom:22px}
+#container .right .con .pjw-nav a{color:#56616a;text-decoration:none;white-space:nowrap}
+#container .right .con a[href]:hover,#container .right .con a[href]:focus{color:#145eae;text-decoration:underline}
+#container .right .con .pjw-heading{font-size:18px;margin:18px 0 8px}
+#container .right .con [id]{scroll-margin-top:76px}
+#container .right .con p.pjw-heading[id]{font-size:22px;border-bottom:1px solid #e8ebed;padding-bottom:4px}
+#container .right .con ol,#container .right .con ul{padding-left:1.75em;margin:6px 0 18px}
+#container .right .con ol li{list-style:decimal outside}
+#container .right .con ul li{list-style:disc outside}
+#container .right .con li{margin-bottom:9px}
+#container .right .con li::marker{color:#858585}
+#container .right .con .pjw-papers li,#container .right .con .pjw-papers li p{font:18px/1.7 "Times New Roman","SimSun",serif;margin-bottom:16px}
+#container .right .con h2{font-size:21px}
+#container .scroll .maincon:nth-child(3):not(:has(.con *)){display:none!important}
+#container .scroll .maincon:nth-child(6) .tt{display:none}
+@media(max-width:820px){
+#container .abcv{display:block;padding-top:12px}
+#container .left{display:grid;grid-template-columns:106px minmax(0,1fr);gap:0 16px}
+#container .ma{grid-row:1/4}
+#container .left .mc{grid-column:1/-1;display:flex;gap:0 22px;flex-wrap:wrap}
+#container .foot,#container .news_list{grid-column:1/-1;margin:0}
+#container .right .con .pjw-nav{margin-top:18px;gap:5px 16px}
+#container .right .con .pjw-papers li,#container .right .con .pjw-papers li p{font-size:17px}
+}
