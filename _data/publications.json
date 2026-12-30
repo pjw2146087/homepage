@@ -1,7 +1,15 @@
 [
   {
     "source": "resume",
-    "authors": "Zhai W, Guo H, Pan J*（独立通讯作者） et al.",
+    "authors": "Pan J*（独立通讯作者）",
+    "title": "Sam-guided structural knowledge distillation with a heterogeneous mixture-of-experts framework for rural road extraction",
+    "venue": "[J]. Expert Systems with Applications, 2027, 340: 135521",
+    "note": "中科院一区，影响因子9.4",
+    "url": "https://doi.org/10.1016/j.eswa.2026.135521"
+  },
+  {
+    "source": "resume",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "An automatic parameter search framework for agricultural machinery trajectory operation mode identification by deeply weakly informed deep reinforcement learning",
     "venue": "[J]. Computers and Electronics in Agriculture, 2026, 253: 112172",
     "note": "中科院一区 TOP，SCI，影响因子 10.3",
@@ -9,7 +17,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, He Z, Liu J, Pan J*（独立通讯作者）",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "DCST-Encoder: A dual-context encoder with spatiotemporal feature enhancement for identifying agricultural machinery trajectory operation modes in multivariate time series",
     "venue": "[J]. Information Processing in Agriculture, 2026",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 8.9",
@@ -17,15 +25,15 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Cheng X, Liu J, Pan J*（独立通讯作者） et al.",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "Agricultural machinery operation mode identification based on a multifiltered graph convolutional neural network with self-learning graph topology",
     "venue": "[J]. GeoInformatica, 2026, 30(2): 28",
-    "note": "CCF B，地理信息学顶刊",
+    "note": "CCF B",
     "url": "https://doi.org/10.1007/s10707-026-00583-1"
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Cao G, Liu J, Pan J*（独立通讯作者） et al.",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "VRPNet: a multi-range spatiotemporal information capture network based on amplified feature deformation",
     "venue": "[J]. Geo-spatial Information Science, 2026: 1-21",
     "note": "中科院二区，SCI，影响因子 5.4",
@@ -33,7 +41,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Luo T, Li Y, Pan J*（独立通讯作者） et al.",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "Agricultural machinery trajectory field-road classification based on a local direction centrality measurement clustering algorithm and direction statistical feature",
     "venue": "[J]. Geo-spatial Information Science, 2026: 1-21",
     "note": "中科院二区，SCI，影响因子 5.4",
@@ -41,7 +49,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Lyu Z, Li Z, Pan J*（独立通讯作者） et al.",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "SSL-GAT: A self-supervised learning-based graph attention network for agricultural machinery trajectory operation mode identification",
     "venue": "[J]. International Journal of Agricultural and Biological Engineering, 2026, 19(2): 282-293",
     "note": "SCI，影响因子 3.1",
@@ -49,7 +57,7 @@
   },
   {
     "source": "resume",
-    "authors": "Qian Q, Yan D, Liu J, Pan J*（独立通讯作者） et al.",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "An Enhanced Slime Mould Algorithm Based on Quasi-conjugate Search Mechanism",
     "venue": "[J]. Journal of Systems Science and Systems Engineering, 2026: 1-33",
     "note": "SCI，影响因子 2.1",
@@ -57,7 +65,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Luo Y, Liu J, Pan J*（独立通讯作者） et al.",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "An adaptive spatiotemporal two-branch network in time series classification for identifying agricultural machinery trajectory operation modes",
     "venue": "[J]. Applied Soft Computing, 2026",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 7.8",
@@ -65,7 +73,7 @@
   },
   {
     "source": "resume",
-    "authors": "Qian Q, Cao W, Song M, Pan J*（独立通讯作者） et al.",
+    "authors": "Pan J*（独立通讯作者）.",
     "title": "Alzheimer’s disease recognition with a multi-scale feature fusion network based on embedding attention maps",
     "venue": "[J]. Applied Soft Computing, 2025: 114481",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 7.8",
@@ -73,7 +81,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Chen L, Liu J, Pan J*（独立通讯作者） et al.",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "Dual-domain Context-aware network in time series classification for identifying agricultural machinery trajectory operation mode",
     "venue": "[J]. Smart Agricultural Technology, 2025: 101774",
     "note": "SCI，中科院二区，ESI 前 20%期刊，影响因子 7.1",
@@ -81,7 +89,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Zhang X, Liu J, Pan J*（独立通讯作者）, Wu C",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "A dual-level interactive cascade network for agricultural machinery trajectory operation mode identification",
     "venue": "[J]. Computers and Electronics in Agriculture, 2025, 238: 110788",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 10.3",
@@ -89,7 +97,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Wu Y, Liu J, Pan J*（独立通讯作者）, Wu C",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "BiLSTM-SAGCN: a hybrid model of BiLSTM with a semiadaptation graph convolutional network for agricultural machinery trajectory operation mode identification",
     "venue": "[J]. Computers and Electronics in Agriculture, 2025, 230: 110193",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 10.3",
@@ -97,7 +105,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Ni Z, Xu Z, Pan J*（独立通讯作者）, Wu C",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "T2R-pix2pix: A method for constructing rural thematic road network based on pix2pix",
     "venue": "[J]. Computers and Electronics in Agriculture, 2025, 230: 109911",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 10.3",
@@ -105,7 +113,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Guo Z, Han R, Pan J*（独立通讯作者） et al.",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "Application note: Autonomous operation mode identification of agricultural machinery with large language models",
     "venue": "[J]. International Journal of Agricultural and Biological Engineering, 2025, 18(5): 215-222",
     "note": "SCI，中科院三区，影响因子 3.1",
@@ -113,7 +121,7 @@
   },
   {
     "source": "resume",
-    "authors": "潘家文，翟卫欣，郭舟，胡班韶，程承旗，吴才聪",
+    "authors": "潘家文",
     "title": "基于空间衰减自扩散机制的黏菌遗传混合算法",
     "venue": "[J]. 北京大学学报(自然科学版), 2025, 61(01): 14-44",
     "note": "中文EI，卓越期刊",
@@ -121,7 +129,7 @@
   },
   {
     "source": "resume",
-    "authors": "Pan J, Wu C, Zhai W",
+    "authors": "Pan J",
     "title": "A hybrid genetic slime mould algorithm for parameter optimization of field-road trajectory segmentation models",
     "venue": "[J]. Information Processing in Agriculture, 2024, 11(4): 590-602",
     "note": "SCI，中科院一区，影响因子 8.9",
@@ -129,7 +137,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Xu Z, Pan J*（独立通讯作者）, Guo Z, Wu C",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "A general image classification model for agricultural machinery trajectory mode recognition",
     "venue": "[J]. Computers and Electronics in Agriculture, 2024, 227: 109629",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 10.3",
@@ -137,7 +145,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Guo Z, Pan J*（独立通讯作者）, Xu J, Wu C",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "Addressing local sparsity in massive agricultural machinery trajectories: A BiLSTM-GRU approach",
     "venue": "[J]. Computers and Electronics in Agriculture, 2024, 226: 109376",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 10.3",
@@ -145,7 +153,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Xiong X, Mo G, Xiao Y, Wu C, Xu Z, and Pan J*（独立通讯作者）",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "A Bagging-SVM field-road trajectory classification model based on feature enhancement",
     "venue": "[J]. Computers and Electronics in Agriculture, 2024, 217: 108635",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 10.3",
@@ -153,7 +161,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Kuang X, Cheng X, Pan J*（独立通讯作者）, Wu C",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "Reconstruction of missing points in agricultural machinery trajectory based on bidirectional adjacent information",
     "venue": "[J]. Computers and Electronics in Agriculture, 2024, 220: 108920",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 10.3",
@@ -161,7 +169,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Mo G, Xiao Y, Xiong X, Wu C, Zhang X, Xu Z, and Pan J*（独立通讯作者）",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "GAN-BiLSTM network for field-road classification on imbalanced GNSS recordings",
     "venue": "[J]. Computers and Electronics in Agriculture, 2024, 216: 108457",
     "note": "SCI，中科院一区，ESI 前 10%期刊，影响因子 10.3",
@@ -169,7 +177,7 @@
   },
   {
     "source": "resume",
-    "authors": "Qian Q, Li H, Wang A, Pan J*（独立通讯作者）, Song M, Feng Y, Li Y",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "An Augmented Slime Mold Algorithm Based on Spiral Sensing Search Mechanism and Its Engineering Application for Photovoltaic Cell Parameter Identification Problem",
     "venue": "[J]. International Journal of Intelligent Systems, 2025, 2025(1): 9642959",
     "note": "SCI，中科院三区，影响因子 4.8",
@@ -177,7 +185,7 @@
   },
   {
     "source": "resume",
-    "authors": "Pan J, Guo Z, Wu C, Zhai W",
+    "authors": "Pan J",
     "title": "Parameter optimization of the field-road trajectory segmentation model based on the chaos sensing slime mould algorithm",
     "venue": "[J]. Soft Computing, 2024, 28(19): 11065-11132",
     "note": "CCF C期刊论文",
@@ -185,7 +193,7 @@
   },
   {
     "source": "resume",
-    "authors": "Zhai W, Xu Z, Liu J, Xiong X, Pan J*（独立通讯作者）, Chung S, Bochtis D, Wu C",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "Feature deformation network with multi-range feature enhancement for agricultural machinery operation mode identification",
     "venue": "[J]. International Journal of Agricultural and Biological Engineering, 2024, 17(4): 265-275",
     "note": "SCI，中科院三区，影响因子 3.1",
@@ -193,7 +201,7 @@
   },
   {
     "source": "resume",
-    "authors": "Qian Q, Luo W, Pan J*（独立通讯作者）, Song M, Feng Y, Li Y",
+    "authors": "Pan J*（独立通讯作者）",
     "title": "Dual-path differential perturbation sand cat swarm optimization algorithm integrated with escape mechanism",
     "venue": "[J]. Review of Scientific Instruments, 2024, 95(11)",
     "note": "SCI，影响因子 1.6",
@@ -201,7 +209,7 @@
   },
   {
     "source": "resume",
-    "authors": "Qian Q, Pan J（除导师外第一作者）, Song M, Li Y, Yin J, Feng Y, Fu Y",
+    "authors": "Pan J",
     "title": "Generalization of sequence effects from conflict to cueing tasks",
     "venue": "[J]. Psychological Research, 2024, 88(7): 2080-2095",
     "note": "SSCI，影响因子 2.1",
@@ -209,7 +217,7 @@
   },
   {
     "source": "resume",
-    "authors": "Xiao Y, Mo G, Xiong X, Pan J（共同第一作者）, Hu B, Wu C, Zhai W",
+    "authors": "Pan J",
     "title": "DR-XGBoost: An XGBoost model for field-road segmentation based on dual feature extraction and recursive feature elimination",
     "venue": "[J]. International Journal of Agricultural and Biological Engineering, 2023, 16(3)",
     "note": "SCI，中科院三区，影响因子 3.1",
@@ -217,7 +225,7 @@
   },
   {
     "source": "resume",
-    "authors": "翟卫欣，潘家文（除导师外第一作者），兰玉彬，吴才聪",
+    "authors": "潘家文（除导师外第一作者）",
     "title": "基于多元振荡黏菌算法的田路分割模型参数优化方法",
     "venue": "[J]. 农业工程学报, 2022, 38(18): 176-183",
     "note": "中文EI，卓越期刊",
@@ -225,7 +233,7 @@
   },
   {
     "source": "resume",
-    "authors": "潘家文，钱谦，伏云发，冯勇",
+    "authors": "潘家文",
     "title": "模糊自适应并行遗传算法在函数优化中的应用",
     "venue": "[J]. 小型微型计算机系统, 2021, 42(11): 2313-2322",
     "note": "CSCD核心，CCF 中文B类",
@@ -233,7 +241,7 @@
   },
   {
     "source": "resume",
-    "authors": "潘家文，钱谦，伏云发，冯勇",
+    "authors": "潘家文",
     "title": "最优权动态控制学习机制的多种群遗传算法",
     "venue": "[J]. 计算机科学与探索, 2021, 15(12): 2421-2437",
     "note": "CSCD核心，CCF 中文B类",
@@ -241,7 +249,7 @@
   },
   {
     "source": "resume",
-    "authors": "Qian Q（硕导）, Pan J（除导师外第一作者）, Song M, Feng Y, Fu Y, Shinomori K",
+    "authors": "Pan J（除导师外第一作者）",
     "title": "Feature Integration is not the whole story of the sequence effects of symbolic cueing",
     "venue": "[J]. Journal of Cognitive Psychology, 2020, 32(7), 645-660",
     "note": "SSCI，影响因子 1.5",

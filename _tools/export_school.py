@@ -1,13 +1,19 @@
 """Generate editable WebPlus HTML fragments locally. No network access or publishing."""
 import argparse
 import json
+import re
 from html import escape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 
 DATA = Path(__file__).resolve().parents[1] / "_data"
 HOMEPAGE = "https://pjw2146087.github.io/homepage/"
+SELF = re.compile(
+    r"(?<!\w)(?:Pan\s+J|Jiawen\s+Pan|潘家文)(?!\w)"
+    r"\*?(?:\s*(?:（[^（）]*）|\([^()]*\)))?", re.IGNORECASE
+)
+VENUE_DOI = re.compile(r"\s*DOI\s*[:：]\s*(10\.\d{4,9}/\S+)$", re.IGNORECASE)
 
 
 def paragraph(text):
@@ -40,17 +46,55 @@ def recruitment(profile):
 
 
 def citation(paper):
-    title = escape(paper["title"])
-    url = paper.get("url", "")
+    authors = SELF.sub(
+        r'<strong style="color:#C00000;text-decoration:underline">\g<0></strong>',
+        escape(paper["authors"].strip().rstrip(".")),
+    )
+    venue = paper["venue"].strip().rstrip(".")
+    url = paper.get("url", "").strip()
+    # Keep publisher landing pages as targets, even if the DOI is in the citation.
+    match = VENUE_DOI.search(venue)
+    doi = ""
+    if match:
+        doi = match.group(1)
+        venue = venue[:match.start()].rstrip(". ")
+        url = url or f"https://doi.org/{doi}"
+    result = f'{authors}. {escape(paper["title"])}{escape(venue)}.'
     if url:
         address = urlsplit(url)
         if address.scheme != "https" or not address.hostname:
             raise ValueError(f"请核对论文链接 {url!r}")
-        title = f'<a href="{escape(url)}">{title}</a>'
-    note = f'（{escape(paper["note"])}）' if paper.get("note") else ""
-    authors = escape(paper["authors"].rstrip("."))
-    venue = escape(paper["venue"].rstrip("."))
-    return f'<li>{authors}. {title}{venue}.{note}</li>'
+        if not doi:
+            path = unquote(address.path)
+            if address.hostname in {"doi.org", "dx.doi.org"}:
+                doi = path.lstrip("/")
+            elif "/doi/10." in path:
+                doi = path.split("/doi/", 1)[1]
+        label = f"DOI:{doi}" if doi else "论文链接"
+        result += (f' <a href="{escape(url)}" style="color:#0070C0;'
+                   f'text-decoration:underline;overflow-wrap:anywhere">{escape(label)}</a>')
+    note = paper.get("note", "").strip()
+    if note:
+        result += f' （<strong style="color:#0000FF">{escape(note)}</strong>）'
+    return f'<li style="color:#000000">{result}</li>'
+
+
+def intellectual_property(profile):
+    parts = []
+    patents = profile.get("patents", [])
+    software = profile.get("software_copyrights", [])
+    if patents:
+        parts.extend([heading("专利"), listing([
+            "，".join(filter(None, [p["title"], f'申请号 {p["application_number"]}', p.get("type")]))
+            for p in patents
+        ])])
+    parts.append(heading("软件著作"))
+    if software:
+        parts.append(listing([
+            f'{s["title"]}，{s["year"]}，{s["registration_number"]}，软件著作权登记。'
+            for s in software
+        ]))
+    return parts
 
 
 def render(profile, publications):
@@ -60,6 +104,10 @@ def render(profile, publications):
         profile["project_summary"],
         *profile["service"],
     ]
+    homepage_link = f'<a href="{HOMEPAGE}" style="color:#0070C0;text-decoration:underline">{HOMEPAGE}</a>'
+    intro = [paragraph(line).replace(HOMEPAGE, homepage_link) for line in bio if line.strip()]
+    if not any(HOMEPAGE in line for line in bio):
+        intro.append(f'<p>更多信息请参阅<a href="{HOMEPAGE}">个人学术主页</a>。</p>')
     fields = []
     for area in profile["research"]:
         fields.extend([heading(area["name"]), paragraph(area["description"])])
@@ -67,18 +115,16 @@ def render(profile, publications):
     papers = [citation(p) for p in publications if p["source"] in ("school", "resume")]
     if not papers:
         raise ValueError("没有可供学校主页展示的论文，请核对数据来源")
+    period = profile["publication_period"].strip()
     return {
-        "01-自我介绍": [
-            *map(paragraph, bio),
-            f'<p>更多信息请参阅<a href="{HOMEPAGE}">个人学术主页</a>。</p>',
-        ],
+        "01-自我介绍": intro,
         "02-教育经历": [
             paragraph(f'{e["period"]}，{e["school"]}，{e["description"]}'
                       + (f'，导师为 {e["advisor"]}' if e.get("advisor") else ""))
             for e in profile["education"]
         ],
         "03-工作经历": [
-            paragraph(f'{e["period"]}，{e["organization"]}，{e["description"]}')
+            paragraph("，".join(filter(None, [e["period"], e["organization"], e.get("description")])))
             for e in profile["experience"] if e["source"] in ("school", "resume")
         ],
         "04-研究领域": fields,
@@ -86,7 +132,8 @@ def render(profile, publications):
             paragraph("，".join(filter(None, [p["name"], p["fund"], p.get("period"), p["role"]])))
             for p in profile["projects"]
         ],
-        "06-论文著作": [paragraph(profile["publication_period"]), "<ol>", *papers, "</ol>"],
+        "06-论文著作": ([paragraph(period)] if period else []) + ["<ol>", *papers, "</ol>"],
+        "07-科技成果-知识产权": intellectual_property(profile),
     }
 
 

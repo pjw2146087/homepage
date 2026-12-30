@@ -10,65 +10,85 @@ redirect_from:
 {% assign profile = site.data.profile %}
 <div class="academic-profile">
   <span class="anchor" id="about-me"></span>
+  {% assign homepage_url = site.url | append: site.baseurl | append: "/" %}
+  {% capture homepage_link %}<a class="profile-homepage" href="{{ homepage_url | escape }}" rel="noopener">{{ homepage_url | escape }}</a>{% endcapture %}
   {% for paragraph in profile.intro %}
-  <p>{{ paragraph | escape }}</p>
+  <p>{{ paragraph | escape | replace: homepage_url, homepage_link }}</p>
   {% endfor %}
 
-  <p>{{ profile.publication_summary | escape }}</p>
+  {% if profile.publication_summary.size > 0 %}<p>{{ profile.publication_summary | escape }}</p>{% endif %}
 
   {% for area in profile.research %}
   <p><strong>{{ area.name | escape }}</strong>　{{ area.description | escape }}</p>
   {% endfor %}
-  <p class="openings-link"><a href="#-opportunities" target="_self">招生与招聘信息</a>　研究生、本科实习与毕业设计、工程师与科研助理</p>
+  <p class="openings-link">
+    <a href="#-opportunities" target="_self">招生信息</a>
+    <span class="openings-notice">{{ profile.recruitment_notice | escape }}</span>
+  </p>
 
-  <h1 id="-educations">📖 Education</h1>
+  <h1 id="-educations">📖 教育背景</h1>
   <ul>
     {% for entry in profile.education %}
-    <li><em>{{ entry.period | escape }}</em>，{{ entry.school | escape }}，{{ entry.description | escape }}{% if entry.advisor %}，导师为 {{ entry.advisor | escape }}{% endif %}。</li>
+    <li><em>{{ entry.period | escape }}</em>，{{ entry.school | escape }}，{{ entry.description | escape }}{% if entry.advisor.size > 0 %}，导师为 {{ entry.advisor | escape }}{% endif %}。</li>
     {% endfor %}
   </ul>
 
-  <h1 id="-experience">💼 Work Experience</h1>
+  <h1 id="-experience">💼 工作经历</h1>
   <ul>
     {% for entry in profile.experience %}
-    <li><em>{{ entry.period | escape }}</em>，{{ entry.organization | escape }}，{{ entry.description | escape }}。</li>
+    <li><em>{{ entry.period | escape }}</em>，{{ entry.organization | escape }}{% if entry.description.size > 0 %}，{{ entry.description | escape }}{% endif %}。</li>
     {% endfor %}
   </ul>
 
-  <h1 id="-projects">🔬 Research Projects</h1>
-  <p>{{ profile.project_summary | escape }}</p>
+  <h1 id="-projects">🔬 科研项目</h1>
+  {% if profile.project_summary.size > 0 %}<p>{{ profile.project_summary | escape }}</p>{% endif %}
   <ul class="projects">
     {% for project in profile.projects %}
     <li>{{ project.name | escape }}，{{ project.fund | escape }}{% if project.period.size > 0 %}，<em>{{ project.period | escape }}</em>{% endif %}，<strong>{{ project.role | escape }}</strong>。</li>
     {% endfor %}
   </ul>
 
-  <h1 id="-publications">📝 Publications</h1>
-  <p>{{ profile.publication_period | escape }}</p>
-  <p class="publication-key">* 表示通讯作者，# 表示导师。作者贡献见各条标注。</p>
-  {% assign main_papers = site.data.publications | where_exp: "paper", "paper.source != 'github'" %}
-  {% assign other_papers = site.data.publications | where: "source", "github" %}
-  {% include publication-list.html papers=main_papers %}
-  {% if other_papers.size > 0 %}
-  <h2 id="other-publications">其他论文</h2>
-  {% include publication-list.html papers=other_papers %}
+  <h1 id="-publications">📝 学术成果</h1>
+  {% if profile.publication_period.size > 0 %}<p>{{ profile.publication_period | escape }}</p>{% endif %}
+  {% include publication-list.html papers=site.data.publications %}
+
+  <h1 id="-intellectual-property">💡 知识产权</h1>
+  <h2 id="patents">专利</h2>
+  <ol class="ip-list">
+    {% for patent in profile.patents %}
+    <li>{{ patent.title | escape }}，<span>申请号 {{ patent.application_number | escape }}</span>{% if patent.type.size > 0 %}，<span>{{ patent.type | escape }}</span>{% endif %}</li>
+    {% endfor %}
+  </ol>
+
+  <h2 id="software-copyrights">软件著作</h2>
+  {% if profile.software_copyrights.size > 0 %}
+  <ol class="ip-list">
+    {% for software in profile.software_copyrights %}
+    <li>{{ software.title | escape }}，{{ software.year | escape }}，<span>{{ software.registration_number | escape }}</span>，软件著作权登记。</li>
+    {% endfor %}
+  </ol>
   {% endif %}
 
+  {% assign service_text = profile.service | join: "" | strip %}
+  {% if service_text.size > 0 %}
   <h1 id="-academic-service">📚 Academic Service</h1>
   <ul>
     {% for item in profile.service %}
-    <li>{{ item | escape }}</li>
+    {% if item.size > 0 %}<li>{{ item | escape }}</li>{% endif %}
     {% endfor %}
   </ul>
+  {% endif %}
 
+  {% if profile.awards.size > 0 %}
   <h1 id="-honors-and-awards">🎖 Honors and Awards</h1>
   <ul>
     {% for item in profile.awards %}
     <li><em>{{ item.period | escape }}</em>，{{ item.name | escape }}。</li>
     {% endfor %}
   </ul>
+  {% endif %}
 
-  <h1 id="-opportunities">📬 招生与招聘</h1>
+  <h1 id="-opportunities">📬 招生信息</h1>
   <p>请将个人简历发送至 <a href="mailto:{{ profile.email | escape }}">{{ profile.email | escape }}</a>。</p>
   {% for group in profile.recruitment %}
   <h2>{{ group.title | escape }}</h2>

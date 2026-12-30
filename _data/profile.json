@@ -7,8 +7,7 @@
   "email": "panjiawen@fafu.edu.cn",
   "school_url": "https://teacher.fafu.edu.cn/pjw/",
   "intro": [
-    "潘家文，山东济南人，主要从事数据挖掘、计算机视觉与智能决策研究。现为农业工程学会大数据专委会委员、中国计算机学会会员。",
-    "在中国农业大学获得工学博士学位。2023 年赴北京大学参加联合培养，2024 年获国家留学基金委（CSC）资助，赴比利时根特大学（Universiteit Gent）访问。2025 年由福建农林大学以“优秀博士”身份引进。"
+    "潘家文，工学博士，硕士生导师，福建省高层次人才，农业工程学会大数据专委会委员，中国计算机学会会员。2025年毕业于中国农业大学计算机科学与技术专业，2023年赴北京大学开展联合培养计划，2024年通过留学基金委（CSC）赴比利时Ghent University进行访问，2025年以“优秀博士“和紧缺急需专业人才身份引进福建农林大学。主要从事时空大数据挖掘，计算机视觉与智能决策等方面研究。目前已在Computers and Electronics in Agriculture，Expert Systems with Applications，Information Processing in Agriculture，北京大学学报（自然科学版）和农业工程学报等国内外知名期刊或CCF系列期刊/会议发表40余篇论文，其中以第一作者或通讯作者身份发表论文30余篇，获得发明专利3项。主持一项福建省自然科学基金面上项目，作为骨干参加2项国家重点研发项目，2项国家自然科学基金项目以及1项云南省科技计划项目。担任Computers and Electronics in Agriculture；Information Processing in Agriculture；Applied Soft Computing；Artificial Intelligence in Agriculture； Journal of Location Based Services等十余期刊或CCF会议审稿人。在International Conference on Smart Agriculture Innovative Development等国际会议进行口头报告。邮箱：panjiawen@fafu.edu.cn。更多信息，请参考个人网站https://pjw2146087.github.io/homepage/"
   ],
   "research": [
     {
@@ -17,7 +16,7 @@
     },
     {
       "name": "计算机视觉与图像处理",
-      "description": "视觉大模型、高分辨率遥感影像实例分割、路网构建、细粒度分类、植物病害检测、自动驾驶三维语义感知与红外自然光图像融合等。"
+      "description": "视觉大模型、农业遥感与智能解译、路网构建、细粒度分类、植物病害检测、自动驾驶三维语义感知与红外自然光图像融合等。"
     },
     {
       "name": "智能决策与统筹优化",
@@ -29,25 +28,25 @@
       "period": "2024–2025",
       "school": "比利时根特大学（Universiteit Gent）",
       "description": "国家公派联合培养博士生，计算机应用技术",
-      "advisor": "Haosheng Huang 教授"
+      "advisor": ""
     },
     {
       "period": "2023–2025",
       "school": "北京大学",
       "description": "时空编码与智能计算联合实验室，联合培养计划",
-      "advisor": "任伏虎教授"
+      "advisor": ""
     },
     {
       "period": "2021–2025",
       "school": "中国农业大学",
       "description": "信息与电气工程学院，博士，计算机科学与技术",
-      "advisor": "翟卫欣副教授"
+      "advisor": ""
     },
     {
       "period": "2018–2021",
       "school": "昆明理工大学",
       "description": "信息与自动化工程学院，硕士，软件工程",
-      "advisor": "钱谦教授（云南省计算机应用技术重点实验室）"
+      "advisor": ""
     },
     {
       "period": "2012–2016",
@@ -57,25 +56,14 @@
   ],
   "experience": [
     {
-      "period": "2025.11–2026.08",
+      "period": "2025.11–至今",
       "organization": "福建农林大学",
-      "description": "计算机与信息学院",
+      "description": "",
       "source": "resume"
-    },
-    {
-      "period": "2025.09–至今",
-      "organization": "福建农林大学",
-      "description": "人工智能学院",
-      "source": "resume"
-    },
-    {
-      "period": "2016–2017",
-      "organization": "北京国电通网络技术有限公司",
-      "description": "网络工程师",
-      "source": "github"
     }
+
   ],
-  "project_summary": "主持福建省自然科学基金面上项目 1 项，作为骨干参加国家重点研发计划项目 2 项、国家自然科学基金项目 2 项和云南省科技厅项目 1 项。",
+  "project_summary": "",
   "projects": [
     {
       "name": "时空弱连接约束下的异构跨模态信息解缠的农村路网生成研究",
@@ -114,21 +102,15 @@
       "role": "参与"
     }
   ],
-  "publication_summary": "在 Computers and Electronics in Agriculture、Applied Soft Computing、Information Processing in Agriculture、International Journal of Agricultural and Biological Engineering、《北京大学学报（自然科学版）》和《农业工程学报》等期刊发表论文 40 余篇，其中以第一作者或通讯作者身份发表 30 余篇。",
+  "publication_summary": "",
   "service": [
-    "担任 Computers and Electronics in Agriculture、Information Processing in Agriculture、Applied Soft Computing、Artificial Intelligence in Agriculture、Mathematics、Measurement、Evolutionary Intelligence、Journal of Location Based Services 等十余种期刊或 CCF 会议的审稿人。",
-    "在 International Conference on Smart Agriculture Innovative Development 等国际会议上作口头报告。"
+    "",
+    ""
   ],
   "awards": [
-    {
-      "period": "2020.12",
-      "name": "云南省省政府奖学金"
-    },
-    {
-      "period": "2020.12",
-      "name": "一等学业奖学金"
-    }
+
   ],
+  "recruitment_notice": "我正招募研究生，本科实习生，欢迎对以上人工智能课题或交叉学科研究感兴趣的学生联系（详见底部招生信息），请将简历和成绩单发送至我的邮箱。",
   "recruitment": [
     {
       "title": "研究生",
@@ -162,25 +144,37 @@
         "情况特殊或特别优秀者，包括有兴趣从事交叉研究的同学，专业不限，可面议。"
       ],
       "benefits": []
+    }
+
+  ],
+  "patents": [
+    {
+      "title": "基于EDIM和NMPD的农机作业调度方法、系统、设备和介质",
+      "type": "发明专利",
+      "application_number": "202511969584.8",
+      "application_date": "2025.12.24",
+      "publication_number": "CN122088888A",
+      "publication_date": "2026.05.26"
     },
     {
-      "title": "工程师与科研助理",
-      "paragraphs": [
-        "我正与孔祥增教授合作，团队正在招募以下两个方向的工程师或科研助理。"
-      ],
-      "label": "招聘方向",
-      "items": [
-        "嵌入式电控方向。具备机械、电子或自动化相关专业背景，了解常见机械传动系统、电机驱动和嵌入式开发，熟悉 ROS/ROS2 框架，具有硬件机械与软件系统的协调能力。",
-        "硬件机械设计方向。具备机械、电子或自动化相关专业背景，能够使用 CAD 绘制机械图纸，并具备关键零部件选型与验证能力。"
-      ],
-      "benefits": [
-        "本科和硕士学历人员采用聘用制合同，博士可入学校事业编。",
-        "薪酬包括基础工资、考核奖励津贴和年终绩效，综合收入优于行业平均水平，享受带薪休假、节日福利等。",
-        "提供农业具身智能领域前沿技术培训。优秀者可参与国家重点研发计划项目，推荐攻读硕博士学位或深造。核心成员可获得农业机器人专利、论文联合署名权。"
-      ]
+      "title": "基于生成对抗网络的农村地区路网构建方法、设备和介质",
+      "type": "发明专利",
+      "application_number": "202510267960.2",
+      "application_date": "2025.03.07",
+      "publication_number": "CN120877083A",
+      "publication_date": "2025.10.31"
+    },
+    {
+      "title": "无人农机实时避障轨迹规划方法、设备和介质",
+      "type": "发明专利",
+      "application_number": "202510470485.9",
+      "application_date": "2025.04.15",
+      "publication_number": "CN120469408A",
+      "publication_date": "2025.08.12"
     }
   ],
-  "publication_period": "近 5 年共发表论文 42 篇，其中以通讯作者或第一作者身份发表 31 篇。成果包括中科院一区或 ESI 前 10% 的 SCI 期刊论文 13 篇、SSCI 论文 2 篇、中文 EI 卓越期刊论文 2 篇。",
+  "software_copyrights": [],
+  "publication_period": "",
   "mentoring": [
     {
       "title": "科研训练与毕业设计",

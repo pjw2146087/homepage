@@ -133,9 +133,49 @@ h1:before, .anchor:before {
 .academic-profile {
   overflow-wrap: anywhere;
   > p, li { line-height: 1.65; }
-  .publication-key { font-size: .9em; color: #5b636b; }
-  .publications li { margin-bottom: .85em; }
-  .openings-link { margin-top: .85em; }
+  h1[id] { scroll-margin-top: 1.2em; }
+  a.profile-homepage, a.profile-homepage:visited {
+    color: #0070C0;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+  }
+  a.profile-homepage:hover, a.profile-homepage:focus { color: #004f87; }
+  .ip-list {
+    padding-left: 1.75em;
+    li { margin-bottom: .55em; }
+    span { display: inline-block; max-width: 100%; }
+  }
+  .publications {
+    list-style: none;
+    padding: 0;
+    color: #171717;
+    font-family: "Times New Roman", "Songti SC", SimSun, serif;
+    font-size: 1.12em;
+
+    li { margin-bottom: .9em; line-height: 1.75; }
+    .publication-author {
+      color: #C00000;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: .13em;
+    }
+    .publication-link { color: #0070C0; text-decoration: underline; overflow-wrap: anywhere; }
+    .publication-link:hover, .publication-link:focus { color: #004f87; }
+    .publication-rating { display: inline-block; max-width: 100%; vertical-align: top; }
+    .publication-note { color: #0000FF; font-weight: 700; }
+  }
+  .openings-link {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    align-items: baseline;
+    gap: .25em 1em;
+    margin-top: .85em;
+
+    @media (max-width: 540px) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  .openings-notice { color: #FF0000; font-weight: 700; }
   a { text-underline-offset: .12em; }
 }
 

@@ -1,7 +1,42 @@
 <ul class="publications">
   {% for paper in include.papers %}
-  {% assign last_char = paper.authors | slice: -1 %}
-  {% capture citation %}{{ paper.authors | escape }}{% unless last_char == "." %}.{% endunless %} {{ paper.title | escape }}{{ paper.venue | escape }}{% endcapture %}
-  <li>{% if paper.url.size > 0 %}<a href="{{ paper.url | escape }}" rel="noopener">{{ citation }}</a>{% else %}{{ citation }}{% endif %}{% if paper.note.size > 0 %}（{{ paper.note | escape }}）{% endif %}.</li>
+    {% assign venue = paper.venue | strip %}
+    {% assign doi = paper.doi | default: "" %}
+    {% if venue contains "DOI:" %}
+      {% assign doi = venue | split: "DOI:" | last | strip %}
+      {% assign venue = venue | split: "DOI:" | first | strip %}
+    {% elsif paper.url contains "doi.org/10." %}
+      {% assign doi = paper.url | split: "doi.org/" | last %}
+    {% elsif paper.url contains "/doi/10." %}
+      {% assign doi = paper.url | split: "/doi/" | last %}
+    {% endif %}
+    {% assign link = paper.url | default: "" %}
+    {% if link == "" and doi != "" %}
+      {% assign link = "https://doi.org/" | append: doi %}
+    {% endif %}
+    {% assign separator = ", " %}
+    {% if paper.authors contains "，" %}{% assign separator = "，" %}{% endif %}
+    {% assign authors = paper.authors | replace: "，", "," | split: "," %}
+    <li>
+      {%- for raw in authors -%}
+        {%- assign author = raw | strip -%}
+        {%- if forloop.last -%}
+          {%- assign end_char = author | slice: -1, 1 -%}
+          {%- if end_char == "." -%}
+            {%- assign n = author.size | minus: 1 -%}
+            {%- assign author = author | slice: 0, n -%}
+          {%- endif -%}
+        {%- endif -%}
+        {%- assign name = author | split: "（" | first | split: "(" | first | remove: "*" | remove: "#" | strip | downcase -%}
+        {%- if name == "pan j" or name == "jiawen pan" or name == "潘家文" -%}
+          <strong class="publication-author">{{ author | escape }}</strong>
+        {%- else -%}
+          {{ author | escape }}
+        {%- endif -%}
+        {%- unless forloop.last -%}{{ separator }}{%- endunless -%}
+      {%- endfor -%}. {{ paper.title | escape }}{{ venue | escape }}{% assign end_char = venue | slice: -1, 1 %}{% unless end_char == "." %}.{% endunless %}
+      {% if link != "" %}<a class="publication-link" href="{{ link | escape }}" rel="noopener">{% if doi != "" %}DOI:{{ doi | escape }}{% else %}论文链接{% endif %}</a>{% endif %}
+      {% if paper.note.size > 0 %}<span class="publication-rating">（<strong class="publication-note">{{ paper.note | escape }}</strong>）</span>{% endif %}
+    </li>
   {% endfor %}
 </ul>
