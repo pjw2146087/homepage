@@ -140,6 +140,17 @@ h1:before, .anchor:before {
     overflow-wrap: anywhere;
   }
   a.profile-homepage:hover, a.profile-homepage:focus { color: #004f87; }
+  .award-year {
+    h2 {
+      margin: 1em 0 .45em;
+      color: #1E709B;
+      font-size: 1.4em;
+      font-weight: 400;
+    }
+    ol { margin: 0; padding-left: 2.5em; }
+    li { margin-bottom: .65em; color: #171717; }
+    li::marker { color: #858585; }
+  }
   .ip-list {
     padding-left: 1.75em;
     li { margin-bottom: .55em; }

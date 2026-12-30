@@ -12,7 +12,7 @@ main:
   - title: "学术服务"
     url: "#-academic-service"
     requires: service
-  - title: "个人荣誉"
+  - title: "荣誉奖励"
     url: "#-honors-and-awards"
     requires: awards
   - title: "招生信息"

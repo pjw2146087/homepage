@@ -97,6 +97,21 @@ def intellectual_property(profile):
     return parts
 
 
+def awards_by_year(awards):
+    years = {}
+    for entry in awards:
+        year = str(entry["year"])
+        fields = (year, entry["name"], entry.get("award"), entry.get("role"))
+        years.setdefault(year, []).append("，".join(filter(None, fields)))
+    parts = []
+    for year in sorted(years, reverse=True):
+        parts.extend([
+            f'<h2 style="color:#1E709B;font-weight:400">{escape(year)}</h2>',
+            listing(years[year]),
+        ])
+    return parts
+
+
 def render(profile, publications):
     bio = [
         *profile["intro"],
@@ -134,6 +149,7 @@ def render(profile, publications):
         ],
         "06-论文著作": ([paragraph(period)] if period else []) + ["<ol>", *papers, "</ol>"],
         "07-科技成果-知识产权": intellectual_property(profile),
+        "08-荣誉及奖励": awards_by_year(profile.get("awards", [])),
     }
 
 

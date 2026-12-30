@@ -44,7 +44,7 @@ redirect_from:
   {% if profile.project_summary.size > 0 %}<p>{{ profile.project_summary | escape }}</p>{% endif %}
   <ul class="projects">
     {% for project in profile.projects %}
-    <li>{{ project.name | escape }}，{{ project.fund | escape }}{% if project.period.size > 0 %}，<em>{{ project.period | escape }}</em>{% endif %}，<strong>{{ project.role | escape }}</strong>。</li>
+    <li>{{ project.name | escape }}，{{ project.fund | escape }}{% if project.period.size > 0 %}，<em>{{ project.period | escape }}</em>{% endif %}{% if project.role.size > 0 %}，<strong>{{ project.role | escape }}</strong>{% endif %}。</li>
     {% endfor %}
   </ul>
 
@@ -80,12 +80,18 @@ redirect_from:
   {% endif %}
 
   {% if profile.awards.size > 0 %}
-  <h1 id="-honors-and-awards">🎖 Honors and Awards</h1>
-  <ul>
-    {% for item in profile.awards %}
-    <li><em>{{ item.period | escape }}</em>，{{ item.name | escape }}。</li>
-    {% endfor %}
-  </ul>
+  <h1 id="-honors-and-awards">🏆 荣誉奖励</h1>
+  {% assign award_years = profile.awards | group_by: "year" | sort: "name" | reverse %}
+  {% for group in award_years %}
+  <section class="award-year" aria-labelledby="awards-{{ group.name | escape }}">
+    <h2 id="awards-{{ group.name | escape }}">{{ group.name | escape }}</h2>
+    <ol>
+      {% for item in group.items %}
+      <li>{{ item.year | escape }}，{{ item.name | escape }}{% if item.award.size > 0 %}，{{ item.award | escape }}{% endif %}{% if item.role.size > 0 %}，{{ item.role | escape }}{% endif %}</li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
   {% endif %}
 
   <h1 id="-opportunities">📬 招生信息</h1>
